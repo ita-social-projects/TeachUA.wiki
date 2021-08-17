@@ -19,3 +19,4 @@ nmedy@softserveinc.com
 
 ![Time Schedule](C:\Users\nmedy\Desktop\123)
 ![image](https://user-images.githubusercontent.com/83717595/129715472-432f621e-6e88-4907-aa4e-108225328ce1.png)
+![image](https://user-images.githubusercontent.com/83717595/129715841-e29f187d-c39d-4ae4-ac1d-6f394a462d4a.png)
