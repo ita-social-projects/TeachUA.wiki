@@ -16,3 +16,5 @@ nmedy@softserveinc.com
 | 4 | Demo | Presenting to the PO tangible results of the development in the last sprint | Project Mentor, Technical Mentor, SEs, QAs, customers (if necessary) | Occurs on the last Thursday of each sprint | 11.00 - 11.30 AM |
 | 5 | Retrospective | Effectiveness evaluation of the last working sprint | Project Mentor, Technical Mentor, SEs, BAs, QAs | Occurs on the last Friday of each sprint | 11.00 - 11.30 AM |
 | 6 | UI/UX Review | Ensuring customers needs with the help of project status discussion, receiving feedback, keeping all stakeholders up to date | Customers, Project Mentor, BAs | Occurs on the first Tuesday of each sprint | 11.00 - 12.00 AM |
+
+![Time Schedule](C:\Users\nmedy\Desktop\123)
