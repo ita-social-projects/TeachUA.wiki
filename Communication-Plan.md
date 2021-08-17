@@ -18,3 +18,4 @@ nmedy@softserveinc.com
 | 6 | UI/UX Review | Ensuring customers needs with the help of project status discussion, receiving feedback, keeping all stakeholders up to date | Customers, Project Mentor, BAs | Occurs on the first Tuesday of each sprint | 11.00 - 12.00 AM |
 
 ![Time Schedule](C:\Users\nmedy\Desktop\123)
+![image](https://user-images.githubusercontent.com/83717595/129715472-432f621e-6e88-4907-aa4e-108225328ce1.png)
