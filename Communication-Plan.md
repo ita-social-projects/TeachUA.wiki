@@ -17,4 +17,4 @@ nmedy@softserveinc.com
 | 5 | Retrospective | Effectiveness evaluation of the last working sprint | Project Mentor, Technical Mentor, SEs, BAs, QAs | Occurs on the last Friday of each sprint | 11.00 - 11.30 AM |
 | 6 | UI/UX Review | Ensuring customers needs with the help of project status discussion, receiving feedback, keeping all stakeholders up to date | Customers, Project Mentor, BAs | Occurs on the first Tuesday of each sprint | 11.00 - 12.00 AM |
 
-file:///C:/Users/nmedy/Desktop/Teach%20UA/Time%20Schedule%20Meetings%20Teach%20UA.jpg
+![Time Schedule Meetings Teach UA.jpg](/.attachments/Time%20Schedule%20Meetings%20Teach%20UA-5992a0a3-c947-46e1-8d73-b5fc0cd18a29.jpg)
