@@ -8,9 +8,7 @@
  
 ## Name convention rules
  
-Epic: "Epic: {Title}"
-User Story: "Epic: {Name} - {Feature Title} - {User Story Summary}"
-Bug: "{Feature Title} - {Problem description}"
- 
- 
+* Epic: "Epic: {Title}"
+* User Story: "Epic: {Name} - {Feature Title} - {User Story Summary}"
+* Bug: "{Feature Title} - {Problem description}"
  
