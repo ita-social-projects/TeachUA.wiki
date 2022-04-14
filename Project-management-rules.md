@@ -6,6 +6,7 @@
 4. Corresponding to feature Milestone should be set to issue.
 5. Issue title should be defined according to name convention rules.
 6. Issue should be closed when it is moved to Done.
+7. Add Jira link in applicable. 
  
 ## Name convention rules
  
