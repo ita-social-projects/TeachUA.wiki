@@ -11,6 +11,8 @@
 
 [Epics](https://github.com/ita-social-projects/TeachUA/issues?q=is%3Aissue+is%3Aopen+label%3AEpic++NOT+%22Epic+list%22+) contain combination of related features for requested functionality. Epic should be tagged with the "Epic" label. BA of the project or another responsible person should update the feature list: add new features, mark as completed once the feature has been implemented.
 
+In scope of the current project, [Milestone](https://github.com/ita-social-projects/TeachUA/milestones) are used to group all issues related to the feature. Each feature has its own milestone which should be created once a new feature has been added to the project. Milestones grouping helps to track completeness of implementation of the feature.  BA of the project or another responsible person create new milestone. Each issue should be tagged with the related milestone. 
+
 # Process flow
 
 ## Functionality request
