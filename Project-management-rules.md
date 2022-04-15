@@ -36,7 +36,7 @@ In scope of the current project, [Milestone](https://github.com/ita-social-proje
 1. Create an issue as following:
 1.1. "bug" label should be added
 1.2. Milestone of related feature should be added.
-1.3. Provide Epic link in Issue description.
+1.3. Provide User story link in Issue description.
 1.4. Provide Jira Link if applicable.
 2. Add issue to "To Do" column of "Backlog" project.
 
