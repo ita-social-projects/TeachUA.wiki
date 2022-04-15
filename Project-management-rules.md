@@ -5,11 +5,11 @@
 
 [Backlog board](https://github.com/ita-social-projects/TeachUA/projects/2) is a board for the development team. Allows to track development process
 
-## Entities
+## Issue Entities
 
 [Epic list](https://github.com/ita-social-projects/TeachUA/issues/1349#issue-1199902236)   is a general epic which comprise the list of epics to be implemented. Already has been created, added to the ‘BA board’ on the top of the desk ‘To Do’. Shouldn’t be moved and deleted. BA of the project or another responsible person should update the epic list: add new epics, mark as completed once the epic has been implemented.
 
-[Feature list](https://github.com/ita-social-projects/TeachUA/issues/1351#issue-1201926975) is a list which contains combination of related features for requested functionality. Should be tagged with the ‘Epic’ label. BA of the project or another responsible person should update the feature list: add new features, mark as completed once the feature has been implemented.
+[Epics](https://github.com/ita-social-projects/TeachUA/issues?q=is%3Aissue+is%3Aopen+label%3AEpic++NOT+%22Epic+list%22+) contain combination of related features for requested functionality. Epic should be tagged with the "Epic" label. BA of the project or another responsible person should update the feature list: add new features, mark as completed once the feature has been implemented.
 
 # Process flow
 
