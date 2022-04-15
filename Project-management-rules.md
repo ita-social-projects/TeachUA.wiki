@@ -2,8 +2,8 @@
 
 ## New set of Features request
 
-1. Create new issue with Features listed (if needed). Epic label should be set.
-2. Update [Epic list](https://github.com/ita-social-projects/TeachUA/issues/1349) with new checkbox item.
+1. Create new issue with Features listed (if needed). Epic label should be added.
+2. Update [Epic list](https://github.com/ita-social-projects/TeachUA/issues/1349) with new checkbox items for Each feature.
 
 ## Features request
 
@@ -25,10 +25,10 @@
 1.4. Provide Jira Link if applicable.
 2. Add issue to "To Do" column of "Backlog" project.
 
-## Issue fixed
+## Issue implemented
 
 1. Close issue.
-2. Move issue to Done columns of BA board and Backlog board
+2. Move issue to Done columns of "BA board" and "Backlog" boards.
 
 ## Feature implemented
 
