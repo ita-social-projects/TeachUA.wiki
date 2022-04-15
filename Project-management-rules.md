@@ -1,3 +1,16 @@
+# Definitions
+
+## Project boards
+[BA board](https://github.com/ita-social-projects/TeachUA/projects/5) is a board for BAs. The purpose is to conduct work flow, understand which user stories the team is working on, track its completeness and status.
+
+[Backlog board](https://github.com/ita-social-projects/TeachUA/projects/2) is a board for the development team. Allows to track development process
+
+## Entities
+
+Epic list  is a general epic which comprise the list of epics to be implemented. Already has been created, added to the ‘BA board’ on the top of the desk ‘To Do’. Shouldn’t be moved and deleted. BA of the project or another responsible person should update the epic list: add new epics, mark as completed once the epic has been implemented.
+
+Feature list is a list with features to be implemented within the appropriate epic. Should be tagged with the ‘Epic’ label. BA of the project or another responsible person should update the feature list: add new features, mark as completed once the feature has been implemented.
+
 # Process flow
 
 ## Functionality request
