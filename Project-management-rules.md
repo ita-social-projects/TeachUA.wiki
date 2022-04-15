@@ -1,3 +1,40 @@
+# Process flow
+
+## New set of Features request
+
+1. Create new issue with Features listed (if needed). Epic label should be set.
+2. Update [Epic list](https://github.com/ita-social-projects/TeachUA/issues/1349) with new checkbox item.
+
+## Features request
+
+1. Create Milestones per features requested requested.
+2. Create issues to implement changes as following:
+5.1 "User Story" label should be added.
+5.2. Milestone of corresponding feature should be added.
+5.3. Provide Epic link in Issue description.
+5.4. Provide Jira Link if applicable.
+6. Add issue to "To Do" column of "BA board" project if additional design specification is required. When design details are provided move issue to "Ready for Development" column of "BA board" project.
+7. Add issue to "To Do" column of "Backlog" project when it is ready and approved for development. 
+
+## Bug found
+
+1. Create an issue as following:
+1.1. "bug" label should be added
+1.2. Milestone of related feature should be added.
+1.3. Provide Epic link in Issue description.
+1.4. Provide Jira Link if applicable.
+2. Add issue to "To Do" column of "Backlog" project.
+
+## Issue fixed
+
+1. Close issue.
+2. Move issue to Done columns of BA board and Backlog board
+
+## Feature implemented
+
+1. Make sure that issues related to functionality are closed. This can be done through milestone tracking.
+2. Mark feature in corresponding Epic.
+
 # Issue creation rules
 
 1. User story can't be present in two or more epics. Each user story is present only in one epic.
@@ -13,4 +50,26 @@
 * Epic: "Epic: {Title}"
 * User Story: "[{Epic Title}] - {Feature Title} - {User Story Summary}"
 * Bug: "{Feature Title} - {Problem description}"
+
+# Tips
+
+## To create a milestone
+
+1. Go to Issues tab and select Milestone.
+![image](https://user-images.githubusercontent.com/51957186/163563442-e0ca3eeb-9fde-4c75-9fe5-76329791f254.png)
+
+2. Select "New milestone".
+![image](https://user-images.githubusercontent.com/51957186/163563720-fc569ed6-7e4a-49c1-a6b9-5146ec09f718.png)
+3. In opened "New milestone" window set feature name in "Title field" and select "Create Milestone".
+
+## Track Progress
+
+Feature status can be tracked through corresponding Milestone:
+![image](https://user-images.githubusercontent.com/51957186/163564889-0a293409-f033-47c5-83d5-4043d68545c7.png)
+All issues with selected milestone can be viewed:
+![image](https://user-images.githubusercontent.com/51957186/163564960-c7717cbb-0ef7-4dcf-896d-2b56f0e1fc03.png)
+
+
+
+
  
