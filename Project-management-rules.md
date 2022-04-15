@@ -11,6 +11,6 @@
 ## Name convention rules
  
 * Epic: "Epic: {Title}"
-* User Story: "Epic: {Name} - {Feature Title} - {User Story Summary}"
+* User Story: "[{Epic Title}] - {Feature Title} - {User Story Summary}"
 * Bug: "{Feature Title} - {Problem description}"
  
