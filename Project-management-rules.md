@@ -7,7 +7,7 @@
 
 ## Entities
 
-]Epic list](https://github.com/ita-social-projects/TeachUA/issues/1349#issue-1199902236)   is a general epic which comprise the list of epics to be implemented. Already has been created, added to the ‘BA board’ on the top of the desk ‘To Do’. Shouldn’t be moved and deleted. BA of the project or another responsible person should update the epic list: add new epics, mark as completed once the epic has been implemented.
+[Epic list](https://github.com/ita-social-projects/TeachUA/issues/1349#issue-1199902236)   is a general epic which comprise the list of epics to be implemented. Already has been created, added to the ‘BA board’ on the top of the desk ‘To Do’. Shouldn’t be moved and deleted. BA of the project or another responsible person should update the epic list: add new epics, mark as completed once the epic has been implemented.
 
 [Feature list](https://github.com/ita-social-projects/TeachUA/issues/1351#issue-1201926975) is a list with features to be implemented within the appropriate epic. Should be tagged with the ‘Epic’ label. BA of the project or another responsible person should update the feature list: add new features, mark as completed once the feature has been implemented.
 
