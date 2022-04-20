@@ -28,7 +28,7 @@ In scope of the current project, [Milestone](https://github.com/ita-social-proje
 * Milestone of corresponding feature should be added.
 * Provide Epic link in Issue description.
 * Provide Jira Link if applicable.
-1. Add issue to "To Do" column of "BA board" project if additional design specification is required. When design details are provided move issue to "Ready for Development" column of "BA board" project.
+1. Add issue to "Elaboration" column of "BA board" project if additional design specification is required. When design details are provided move issue to "To Do" column of "BA board" project.
 1. Add issue to "To Do" column of "Backlog" project when it is ready and approved for development. 
 
 ## Bug found
