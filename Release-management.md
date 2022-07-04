@@ -8,4 +8,10 @@ The team should follow the next steps to deploy updates to the productive enviro
 
 3. Business analyst (if existing on the project) should be informed about the scope (bugs, features) of updates to the production environment
 
-3. The responsible team member (designate Teach Team lead Yaroslav Harasym) should make the description updates on the page following the template. 
+3. The responsible team member (designate Teach Team lead Yaroslav Harasym) should make the description updates on the page following the template.
+
+Below you can find the visual process scheme of deployment updates on the production enviroment
+
+
+[Updates deployment.drawio (1).pdf](https://github.com/ita-social-projects/TeachUA/files/9039342/Updates.deployment.drawio.1.pdf)
+ 
