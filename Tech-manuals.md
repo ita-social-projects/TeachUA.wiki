@@ -1,6 +1,6 @@
 # Checkstyle configuration for IntelliJ IDEA
 
-## Follow the steps:
+### Follow the steps:
 
 -   [Download the Checkstyle plugin.](https://plugins.jetbrains.com/plugin/1065-checkstyle-idea/)
 -   Go to `Settings -> Tools -> Checkstyle`. Click on `"+" (Add) Configuration File -> Use a local Checkstyle file -> Browse` -> and choose configuration file in the root of the project - `checkstyle.xml`. Also add a description for this Checkstyle file, e.g. "TeachUA".
