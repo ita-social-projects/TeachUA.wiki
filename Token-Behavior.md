@@ -17,9 +17,11 @@ Use `/token/refresh` endpoint with REFRESH token in request body:
 
 ![image](https://user-images.githubusercontent.com/77672827/220299630-26204550-26f5-498c-986c-0c854bbf0368.png)
 
-**!Important** After that REFRESH token from _request body_ will be revoked (as refresh tokens are disposable), but in _response body_ you will get new valid REFRESH token to make this process again.
-That means you can even never login again, if you refresh periodically. 
-_Only if REFRESH token expires you should relogin._
+**!Important** 
+After that REFRESH token from _request body_ will be revoked (as refresh tokens are disposable), but in _response body_ you will get new valid REFRESH token to make this process again.
+That means:
+- You can even never login again, if you refresh periodically. 
+- Only if REFRESH token expires you should relogin.
 
 Use `/token/revoke` endpoint to revoke REFRESH token manually:
 
@@ -36,4 +38,5 @@ After that ACCESS token will be refresh automatically in Axios response intercep
 - Documentation: https://axios-http.com/docs/interceptors
 - Or see WithAxios component in TeachUAClient
 
-**!Important** If you do not act on website during REFRESH token life time, token expire and relogin is required.
+**!Important** 
+If you do not act on website during REFRESH token life time, token expire and relogin is required.
