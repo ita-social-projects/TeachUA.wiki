@@ -3,7 +3,7 @@ TeachUA uses JWT for access and refresh tokens.
 - Access token - short-lived (30 minutes)
 - Refresh token - long-lived (3-7 days)
 ## API
-Use `/signin` endpoint to login to get tokens:
+Use `/signin` endpoint to login and get tokens:
 
 ![image](https://user-images.githubusercontent.com/77672827/220295020-bc90328a-c85d-4b59-96c4-de856d9a26e5.png)
 
