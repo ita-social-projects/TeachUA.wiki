@@ -39,4 +39,4 @@ After that ACCESS token will be refresh automatically in Axios response intercep
 - Or see WithAxios component in TeachUAClient
 
 **!Important** 
-If you do not act on website during REFRESH token life time, token expire and relogin is required.
+If you do not act on website during REFRESH token life time, token will expire and revoke automatically. Then relogin is required.
