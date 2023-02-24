@@ -12,6 +12,7 @@ After that you can see a new device in your router - this is our Ubuntu.
 
 ![image](https://user-images.githubusercontent.com/79770699/221030728-8c9fc2bd-1970-4cae-a64b-504108d8a93c.png)
 
+We can see ip of this machine ( in my example it's 192.168.1.106), it will help us later 
 
 # Prerequisites
 Git
