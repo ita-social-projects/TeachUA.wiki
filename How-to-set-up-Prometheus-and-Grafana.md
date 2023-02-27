@@ -112,3 +112,8 @@ Grafana work screen
 ![зображення](https://user-images.githubusercontent.com/79770699/221520782-40b7778f-d43c-4796-9c57-8178f98f08a1.png)
 
 Default login and password is admin admin
+
+Here, you can see premade dashboards that you can use
+
+![зображення](https://user-images.githubusercontent.com/79770699/221521397-e8981f16-18b0-4a85-864e-44bc33a6df51.png)
+
