@@ -96,10 +96,19 @@ How to open the Grafana and Prometheus GUI
 On the host machine we type in the ip address of Ubuntu (192.168.1.106 in my case) and then :port, specifying the port of the application we want to open, with the default settings Prometheus = 9090, Grafana = 3030
 
 Our address should look something like this:
-192.168.1.106:3030 or 192.168.1.106:3030
+192.168.1.106:3030 or 192.168.1.106:9090
 
 Prometheus Startup screen
 
 ![image](https://user-images.githubusercontent.com/79770699/221031424-71caeeb9-08c2-4b0f-8c85-ca77d02bbe55.png)
 
+In Status -> Targets , we can see if everything is OK
+
+![зображення](https://user-images.githubusercontent.com/79770699/221518202-4f8e5b79-f2be-45b7-a8d0-08379d56906f.png)
+
+
 Grafana work screen
+
+![зображення](https://user-images.githubusercontent.com/79770699/221520782-40b7778f-d43c-4796-9c57-8178f98f08a1.png)
+
+Default login and password is admin admin
