@@ -117,3 +117,26 @@ Here, you can see premade dashboards that you can use
 
 ![зображення](https://user-images.githubusercontent.com/79770699/221521397-e8981f16-18b0-4a85-864e-44bc33a6df51.png)
 
+![зображення](https://user-images.githubusercontent.com/79770699/223046938-ff12dd64-c485-4f81-bc16-4bc1c4a73c5a.png)
+
+# How to export dashboard
+
+If you created dashboard, and want to share it in project
+Click desired dashboard -> Gear Icon - Json Model -> Copy everythig -> paste it in scripts/grafana/provisioning/dashboards in new file yourName.json -> commit and create pull request for changes
+![зображення](https://user-images.githubusercontent.com/79770699/223047475-13c0171c-0c4d-4d3f-960c-055663573be3.png)
+
+---------------------------------------------------------------------------------------------------------
+
+![зображення](https://user-images.githubusercontent.com/79770699/223047523-3e881a1e-52c1-45e4-a6d4-ac7500938003.png)
+
+---------------------------------------------------------------------------------------------------------
+
+![зображення](https://user-images.githubusercontent.com/79770699/223047600-92a86b77-4d47-450c-a4c5-bc6dddaa6699.png)
+
+---------------------------------------------------------------------------------------------------------
+
+![зображення](https://user-images.githubusercontent.com/79770699/223047777-97e9000b-3691-468c-86dc-c91831e4697a.png)
+
+---------------------------------------------------------------------------------------------------------
+
+
