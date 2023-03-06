@@ -86,6 +86,11 @@ In file usage.txt you will find a brief explanation how to start and configure G
 
 In the config/prometheus.yml file you can configure the host address, endpoint, and authentication data to collect metrics. 
 
+Basically you should only config prometheus.yml file, and after pasting needed data, it should look something like this
+
+![зображення](https://user-images.githubusercontent.com/79770699/223048433-0d796405-1930-43be-9049-1ac9849dba7f.png)
+
+
 
 # How to run Grafana and Prometheus
 
@@ -104,7 +109,7 @@ Prometheus Startup screen
 
 In Status -> Targets , we can see if everything is OK
 
-![зображення](https://user-images.githubusercontent.com/79770699/221518202-4f8e5b79-f2be-45b7-a8d0-08379d56906f.png)
+![зображення](https://user-images.githubusercontent.com/79770699/223048928-85d334b1-4691-413f-874a-9ba3944dd86e.png)
 
 
 Grafana work screen
@@ -123,7 +128,7 @@ Here, you can see premade dashboards that you can use
 
 If you created dashboard, and want to share it in project
 Click desired dashboard -> Gear Icon - Json Model -> Copy everythig -> paste it in scripts/grafana/provisioning/dashboards in new file yourName.json -> commit and create pull request for changes
-![зображення](https://user-images.githubusercontent.com/79770699/223047475-13c0171c-0c4d-4d3f-960c-055663573be3.png)
+![зображення](https://user-images.githubusercontent.com/79770699/223049134-fb3f8a08-dfb5-4ec5-9ccd-eca93c574519.png)
 
 ---------------------------------------------------------------------------------------------------------
 
